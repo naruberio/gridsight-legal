@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Support — Gridsight</title>
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif; max-width: 720px; margin: 2rem auto; padding: 0 1rem; line-height: 1.7; color: #222; }
+    h1, h2 { font-weight: 600; }
+    h2 { margin-top: 2rem; border-bottom: 1px solid #eee; padding-bottom: 0.3rem; }
+    a { color: #4B5563; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    ul { padding-left: 1.2rem; }
+    .meta { color: #666; font-size: 0.95rem; }
+    footer { margin-top: 3rem; color: #666; font-size: 0.9rem; border-top: 1px solid #eee; padding-top: 1rem; }
+  </style>
+</head>
+<body>
+  <p class="meta"><a href="index.html">&larr; Legal &amp; Support</a> | <a href="support-ja.html">日本語</a></p>
+  <h1>Support — Gridsight</h1>
+  <p class="meta">Updated: 2026-08-25</p>
+
+  <h2>How to use</h2>
+  <ol>
+    <li>Type or paste what you have into the single field — MGRS, UTM, decimal degrees, degrees and minutes, or degrees, minutes and seconds. The App works out which it is.</li>
+    <li>Read the same place in every other notation underneath. Tap a line to copy it.</li>
+    <li>Choose the MGRS precision you need, from 10 km down to 1 m. Save a place as a waypoint if you want it back later.</li>
+  </ol>
+
+  <h2>FAQ</h2>
+  <p><strong>It says my coordinate cannot be read</strong><br>Check the notation. MGRS needs the zone, band, the two 100 km square letters and an even number of digits (for example 18SUJ2339407395). Latitude and longitude can be typed as 35.6586, 139.7454 or in degrees and minutes or degrees, minutes and seconds.</p>
+  <p><strong>It refuses a position near the pole</strong><br>MGRS and UTM only cover 80°S to 84°N. Beyond that the correct grid is UPS, which this App does not support. It refuses rather than showing an approximate answer.</p>
+  <p><strong>Where is the map?</strong><br>There is not one, deliberately. A map needs tiles, and tiles need a connection — which would break the one thing this App promises, that it works with no signal.</p>
+  <p><strong>Does it send my position anywhere?</strong><br>No. Location is used on the device to display a grid reference, and the App contains no network code at all. See the Privacy Policy.</p>
+  <p><strong>How do I know the conversions are right?</strong><br>Every build is checked against PROJ for UTM and against a GEOTRANS-derived library for MGRS strings, at eight test points including the equator, the southern limit, zone boundaries and the Norway and Svalbard exceptions.</p>
+
+  <h2>Contact</h2>
+  <p>Email <a href="mailto:konpei.work@gmail.com">konpei.work@gmail.com</a>. We usually reply within a few business days. Please include your iOS version and device model, and what you were doing when the problem happened.</p>
+  <footer>Gridsight is published by Naruberio LLC. Contact: <a href="mailto:konpei.work@gmail.com">konpei.work@gmail.com</a></footer>
+</body>
+</html>

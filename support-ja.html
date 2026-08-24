@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>サポート — Gridsight</title>
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif; max-width: 720px; margin: 2rem auto; padding: 0 1rem; line-height: 1.7; color: #222; }
+    h1, h2 { font-weight: 600; }
+    h2 { margin-top: 2rem; border-bottom: 1px solid #eee; padding-bottom: 0.3rem; }
+    a { color: #4B5563; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    ul { padding-left: 1.2rem; }
+    .meta { color: #666; font-size: 0.95rem; }
+    footer { margin-top: 3rem; color: #666; font-size: 0.9rem; border-top: 1px solid #eee; padding-top: 1rem; }
+  </style>
+</head>
+<body>
+  <p class="meta"><a href="index.html">&larr; Legal &amp; Support</a> | <a href="support.html">English</a></p>
+  <h1>サポート — Gridsight</h1>
+  <p class="meta">更新日: 2026-08-25</p>
+
+  <h2>使い方</h2>
+  <ol>
+    <li>手元の表記をそのまま 1 つの入力欄に入れます（MGRS・UTM・十進度・度分・度分秒のどれでも）。どの形式かはアプリが判定します。</li>
+    <li>同じ場所の別表記が下に並びます。行をタップするとコピーできます。</li>
+    <li>MGRS の精度は 10 km〜1 m から選べます。後で使う場所はウェイポイントとして保存できます。</li>
+  </ol>
+
+  <h2>よくある質問</h2>
+  <p><strong>座標として読めないと表示されます</strong><br>表記をご確認ください。MGRS はゾーン・バンド・100 km 方眼の 2 文字・偶数桁の数字が必要です（例: 18SUJ2339407395）。緯度経度は 35.6586, 139.7454 のほか、度分・度分秒でも入力できます。</p>
+  <p><strong>極域に近い位置が拒否されます</strong><br>MGRS・UTM の対象は南緯 80 度〜北緯 84 度です。その外は UPS グリッドが正しく、本アプリは対応していません。近似値を出さずに拒否します。</p>
+  <p><strong>地図はありませんか</strong><br>意図的に持っていません。地図はタイルの取得に通信が要り、「圏外で動く」という本アプリの前提が崩れるためです。</p>
+  <p><strong>現在地はどこかに送信されますか</strong><br>送信しません。位置情報はグリッドを表示するために端末内で使うだけで、通信のコード自体がありません（プライバシーポリシーをご確認ください）。</p>
+  <p><strong>変換が正しいことはどう確かめていますか</strong><br>ビルドのたびに、UTM は PROJ、MGRS 文字列は GEOTRANS 由来のライブラリと突き合わせています。検証点は赤道・南限・ゾーン境界・ノルウェーとスバールバルの例外を含む 8 か所です。</p>
+
+  <h2>お問い合わせ</h2>
+  <p><a href="mailto:konpei.work@gmail.com">konpei.work@gmail.com</a> までメールでご連絡ください。数営業日以内に返信しています。iOS のバージョン・端末の機種・発生時の操作を添えていただけると助かります。</p>
+  <footer>Gridsight の提供元は Naruberio LLC です。連絡先: <a href="mailto:konpei.work@gmail.com">konpei.work@gmail.com</a></footer>
+</body>
+</html>
